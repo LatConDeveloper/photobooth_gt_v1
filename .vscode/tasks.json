@@ -1,0 +1,220 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "install-dependencies",
+      "type": "shell",
+      "command": "echo",
+      "args": ["Installing dependencies..."],
+      "group": "build",
+      "presentation": {
+        "echo": true,
+        "reveal": "always",
+        "focus": false,
+        "panel": "shared"
+      },
+      "dependsOrder": "parallel",
+      "dependsOn": [
+        "install-backend-deps",
+        "install-frontend-deps"
+      ]
+    },
+    {
+      "label": "install-backend-deps",
+      "type": "shell", 
+      "command": "npm",
+      "args": ["install"],
+      "options": {
+        "cwd": "${workspaceFolder}/photo-booth-app/backend"
+      },
+      "group": "build",
+      "presentation": {
+        "echo": true,
+        "reveal": "silent",
+        "focus": false,
+        "panel": "shared"
+      }
+    },
+    {
+      "label": "install-frontend-deps",
+      "type": "shell",
+      "command": "npm", 
+      "args": ["install"],
+      "options": {
+        "cwd": "${workspaceFolder}/photo-booth-app/frontend"
+      },
+      "group": "build",
+      "presentation": {
+        "echo": true,
+        "reveal": "silent", 
+        "focus": false,
+        "panel": "shared"
+      }
+    },
+    {
+      "label": "🏗️ Build Backend",
+      "type": "shell",
+      "command": "npm",
+      "args": ["run", "build"],
+      "options": {
+        "cwd": "${workspaceFolder}/photo-booth-app/backend"
+      },
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "presentation": {
+        "echo": true,
+        "reveal": "always",
+        "focus": false,
+        "panel": "shared"
+      },
+      "problemMatcher": ["$tsc"]
+    },
+    {
+      "label": "🚀 Start Backend Dev",
+      "type": "shell",
+      "command": "npm",
+      "args": ["run", "dev"],
+      "options": {
+        "cwd": "${workspaceFolder}/photo-booth-app/backend"
+      },
+      "group": "build",
+      "presentation": {
+        "echo": true,
+        "reveal": "always",
+        "focus": false,
+        "panel": "dedicated",
+        "showReuseMessage": true
+      },
+      "isBackground": true,
+      "problemMatcher": {
+        "pattern": {
+          "regexp": "^(.*)$",
+          "file": 1
+        },
+        "background": {
+          "activeOnStart": true,
+          "beginsPattern": ".*Starting.*",
+          "endsPattern": ".*Server is running.*"
+        }
+      }
+    },
+    {
+      "label": "📱 Start Frontend Dev",
+      "type": "shell",
+      "command": "npm",
+      "args": ["start"],
+      "options": {
+        "cwd": "${workspaceFolder}/photo-booth-app/frontend"
+      },
+      "group": "build",
+      "presentation": {
+        "echo": true,
+        "reveal": "always",
+        "focus": false,
+        "panel": "dedicated",
+        "showReuseMessage": true
+      },
+      "isBackground": true
+    },
+    {
+      "label": "🧪 Run Backend Tests",
+      "type": "shell",
+      "command": "npm",
+      "args": ["test"],
+      "options": {
+        "cwd": "${workspaceFolder}/photo-booth-app/backend"
+      },
+      "group": "test",
+      "presentation": {
+        "echo": true,
+        "reveal": "always",
+        "focus": false,
+        "panel": "dedicated"
+      }
+    },
+    {
+      "label": "🧪 Run Frontend Tests",
+      "type": "shell",
+      "command": "npm",
+      "args": ["test"],
+      "options": {
+        "cwd": "${workspaceFolder}/photo-booth-app/frontend"
+      },
+      "group": "test",
+      "presentation": {
+        "echo": true,
+        "reveal": "always",
+        "focus": false,
+        "panel": "dedicated"
+      }
+    },
+    {
+      "label": "🔍 Lint Backend",
+      "type": "shell",
+      "command": "npx",
+      "args": ["eslint", "src", "--ext", ".ts", "--fix"],
+      "options": {
+        "cwd": "${workspaceFolder}/photo-booth-app/backend"
+      },
+      "group": "build",
+      "presentation": {
+        "echo": true,
+        "reveal": "always",
+        "focus": false,
+        "panel": "shared"
+      },
+      "problemMatcher": ["$eslint-stylish"]
+    },
+    {
+      "label": "🔍 Lint Frontend",
+      "type": "shell",
+      "command": "npx",
+      "args": ["eslint", "src", "--ext", ".ts,.tsx", "--fix"],
+      "options": {
+        "cwd": "${workspaceFolder}/photo-booth-app/frontend"
+      },
+      "group": "build",
+      "presentation": {
+        "echo": true,
+        "reveal": "always",
+        "focus": false,
+        "panel": "shared"
+      },
+      "problemMatcher": ["$eslint-stylish"]
+    },
+    {
+      "label": "🧹 Clean All",
+      "type": "shell",
+      "command": "echo",
+      "args": ["Cleaning all build artifacts..."],
+      "dependsOrder": "parallel",
+      "dependsOn": [
+        "clean-backend",
+        "clean-frontend"
+      ],
+      "group": "build"
+    },
+    {
+      "label": "clean-backend",
+      "type": "shell",
+      "command": "rm",
+      "args": ["-rf", "dist", "node_modules/.cache"],
+      "options": {
+        "cwd": "${workspaceFolder}/photo-booth-app/backend"
+      },
+      "group": "build"
+    },
+    {
+      "label": "clean-frontend", 
+      "type": "shell",
+      "command": "rm",
+      "args": ["-rf", ".expo", "node_modules/.cache"],
+      "options": {
+        "cwd": "${workspaceFolder}/photo-booth-app/frontend"
+      },
+      "group": "build"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "recommendations": [
+    // Backend Development
+    "bradlc.vscode-tailwindcss",
+    "esbenp.prettier-vscode",
+    "dbaeumer.vscode-eslint",
+    "ms-vscode.vscode-typescript-next",
+    "orta.vscode-jest",
+    "humao.rest-client",
+    "rangav.vscode-thunder-client",
+    
+    // Frontend Development (React Native/Expo)
+    "ms-vscode.vscode-react-native",
+    "formulahendry.auto-rename-tag",
+    "bradlc.vscode-tailwindcss",
+    "ms-vscode.vscode-json",
+    "christian-kohler.path-intellisense",
+    
+    // Database & APIs
+    "ckolkman.vscode-postgres",
+    "mtxr.sqltools",
+    "mtxr.sqltools-driver-pg",
+    "humao.rest-client",
+    
+    // Git & Version Control
+    "eamodio.gitlens",
+    "github.vscode-pull-request-github",
+    
+    // Debugging & Testing
+    "ms-vscode.js-debug",
+    "hbenl.vscode-test-explorer",
+    "kavod-io.vscode-jest-test-adapter",
+    
+    // Productivity
+    "christian-kohler.npm-intellisense",
+    "bradlc.vscode-tailwindcss",
+    "yzhang.markdown-all-in-one",
+    "ms-vscode.vscode-json",
+    
+    // Docker (if needed in future)
+    "ms-vscode-remote.remote-containers",
+    
+    // Environment Variables
+    "mikestead.dotenv",
+    
+    // Code Quality
+    "sonarsource.sonarlint-vscode",
+    "streetsidesoftware.code-spell-checker"
+  ]
+}

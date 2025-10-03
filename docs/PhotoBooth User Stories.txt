@@ -1,0 +1,132 @@
+
+# 📸 Photo Booth App – User Stories
+
+---
+
+## Epic 1: Attract & Engagement
+
+**Goal:** Draw users in and start their photo session easily.
+
+* **As a Guest**, I want to see an attract screen with engaging video/text, so that I am encouraged to use the booth.
+* **As a Guest**, I want to tap anywhere on the screen to begin, so that the interaction is simple and intuitive.
+* **As an Admin**, I want to upload a custom attract video and change the text, so that the booth reflects my brand/event.
+* **As an Admin**, I want to override the default timer for each screen, so that if no one interacts, it returns to the attract screen automatically.
+* **NEW (MVP)** — **As an Admin**, I want a hidden gesture (e.g., 5 taps in a corner) followed by a PIN to open configuration, so that only authorized staff can change settings.
+
+---
+
+## Epic 2: Layout Selection
+
+**Goal:** Guests choose how their photos will be arranged.
+
+* **As a Guest**, I want to select from different photo layouts (3‑photo strip, 4‑photo strip, collage, 4x6, etc.), so that I can personalize my photo session.
+* **As an Admin**, I want to enable/disable specific layouts, so that I control which formats are offered.
+* **As an Admin**, I want to configure the default selected layout, so that sessions can flow faster.
+* **NEW (MVP)** — **As a Guest**, I want to see **prices on each layout option** and choose the layout **before** taking photos, so that I know cost and number of shots up front.
+
+---
+
+## Epic 3: Photo Capture
+
+**Goal:** Take and preview photos.
+
+* **As a Guest**, I want to capture photos using the booth camera, so that I can be part of the experience.
+* **As a Guest**, I want a countdown before each photo, so that I can pose properly.
+* **As a Guest**, I want to retake a photo if I don’t like it, so that I’m satisfied with the result.
+* **As an Admin**, I want to override the default countdown duration and photo retake limits, so that the session experience is consistent.
+* **As an Admin**, I want to set the system to use the front facing (default), rear facing or an external DSLR camera (Canon R100).
+* **NEW (MVP)** — **As a Guest**, I want a **large, high‑contrast 3‑2‑1 countdown** and clear pacing for multi‑shot strips, so that I can time my pose.
+* **NEW (MVP)** — **As an Admin**, I want to **limit retakes to N** and allow **retake of the last shot only**, so that sessions keep moving.
+
+---
+
+## Epic 4: Template & Branding
+
+**Goal:** Apply overlays, borders, and themes.
+
+* **As a Guest**, I want to choose from event templates (e.g., holiday borders, wedding theme), so that my photo has a fun design.
+* **As an Admin**, I want to upload PNG templates or create simple designs with an editor, so that I can brand the booth for each event.
+* **As an Admin**, I want to assign templates to specific layouts, so that the designs fit correctly.
+* **NEW (MVP)** — **As a Guest**, I want to **apply a template and basic filters (B/W, Sepia, Glam)** after capture, so that my layout looks on‑brand before I buy.
+
+---
+
+## Epic 5: Product Selection
+
+**Goal:** Decide how photos are delivered.
+
+* **As a Guest**, I want to choose whether to print or get a digital version, so that I can receive the photos in the way I prefer.
+* **As a Guest**, I want digital options (email, SMS, AirDrop, QR code download), so that I can quickly share the photos.
+* **As a Guest**, I want print options (if a printer is connected), so that I can take a physical keepsake home.
+* **As an Admin**, I want to configure available products (digital, print), so that I can control costs and offerings.
+* **As an Admin**, I want to configure delivery channels (email only, or SMS + QR, etc.), so that I align with the event needs.
+* **NEW (MVP)** — **As a Guest**, I want to see **upsell alternatives** (e.g., 4x6 made from my strip photos) and **add them to my order**, so that I can purchase more.
+* **NEW (MVP)** — **As a Guest**, I want to **set print quantities per layout**, so that I can buy multiple copies easily.
+* **NEW (MVP)** — **As a Guest**, if I pay for **print**, I want the **digital version included automatically**, so that I don’t pay twice.
+* **NEW (MVP)** — **As a Guest**, when the printer is not available or disabled, I want a **clean digital‑only flow**, so that the experience is still smooth.
+* **NEW (M1)** — **As a Guest**, I want a **Boomerang (short loop) or short video** product, so that I can buy/share motion media.
+
+---
+
+## Epic 6: Payment & Checkout
+
+**Goal:** Guests pay easily for their chosen product.
+
+* **As a Guest**, I want to pay via NFC, EMV (chip card), or QR code, so that payment is quick and flexible.
+* **As a Guest**, I want to see the price clearly before paying, so that I know the cost upfront.
+* **As a Guest**, I want confirmation of successful payment, so that I know my purchase went through.
+* **As an Admin**, I want to configure pricing per product (digital vs print), so that I can monetize appropriately.
+* **As an Admin**, I want to connect my preferred payment provider, so that transactions are secure and reliable.
+* **NEW (MVP)** — **As an Admin**, I want to toggle **pay‑before** (coin‑op) **vs** **pay‑after** (rental/demo), so that I can adapt the flow.
+* **NEW (MVP)** — **As an Admin**, I want a **demo/simulation amount (e.g., $0.01)** for tradeshows, so that we can demo payments reliably.
+* **NEW (M1)** — **As an Admin**, I want to choose among **Square / Intercard / Stripe** providers from one screen, so that setup is faster.
+
+---
+
+## Epic 7: Session Completion
+
+**Goal:** Provide a clear success flow.
+
+* **As a Guest**, I want to see a success screen (thank you, branding, etc.), so that I know my session is finished.
+* **As a Guest**, I want to return automatically to the attract screen after a short delay, so that the booth is ready for the next guest.
+* **As an Admin**, I want to configure the success screen with event branding or sponsor messages, so that I maximize engagement.
+
+---
+
+## Epic 8: Admin Configuration & Management
+
+**Goal:** Flexible, event‑ready booth management.
+
+* **As an Admin**, I want an easily accessible yet somewhat hidden option (with PIN code) to enter a configuration screen, so that only I can make changes.
+* **As an Admin**, I want to configure available layouts, templates, and products, so that I tailor the booth to my event.
+* **As an Admin**, I want to upload/update content (videos, templates, text) easily, so that I can refresh branding for each event.
+* **As an Admin**, I want to configure screen timers, so that I can control how long each step stays active.
+* **As an Admin**, I want reporting on usage (sessions completed, products purchased, revenue), so that I can measure booth performance.
+* **NEW (MVP)** — **As an Admin**, I want to **switch modes quickly** (Coin‑op / Rental / Free Play and **Digital‑only**), so that I can adapt to hardware or business needs.
+* **NEW (MVP)** — **As an Admin**, I want **quick price controls** (per location/event), so that I can adjust pricing on the fly.
+* **NEW (MVP)** — **As an Admin**, I want to **upload Attract assets directly on iPad** (Files/Photos/AirDrop), so that I don’t need a laptop.
+* **NEW (MVP)** — **As an Admin**, I want **layout & shot controls** and to expose **multiple print sizes** when the printer supports them, so that I can offer the right SKUs.
+
+---
+
+## Epic 9: System & Reliability
+
+**Goal:** Ensure smooth operations.
+
+* **As a Guest**, I want the booth to be responsive, so that my experience is smooth and fun.
+* **As an Admin**, I want offline mode with queued digital deliveries, so that the booth still works if Wi‑Fi is unstable.
+* **As an Admin**, I want the app to detect if a printer is connected, so that print options are only shown when available.
+* **As an Admin**, I want error handling and fallback (e.g., failed payment retry), so that I don’t lose revenue.
+* **NEW (MVP)** — **As an Admin**, I want **hardware status** (camera/printer/reader) and **automatic fallbacks** (hide print if printer absent), so that sessions don’t break.
+* **NEW (M1)** — **As an Admin**, I want to **A/B test pay‑flow** (pre vs post) and track conversion, so that I can optimize revenue.
+* **NEW (M1)** — **As an Admin**, I want **offline delivery queue & retry with backoff**, so that digital delivery is reliable.
+
+---
+
+## Epic 10: Advanced Modes (Optional, M1)
+
+**Goal:** Offer motion‑based products in future increments.
+
+* **As a Guest**, I want a **Boomerang/short loop** capture option, so that I can buy/share fun motion content.
+* **As a Guest**, I want a **short video testimonial** capture option (15–60 s), so that I can record a message.
+* **As an Admin**, I want to price and enable/disable these modes per event, so that I can align with goals.

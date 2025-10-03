@@ -1,0 +1,1 @@
+// This file defines shared TypeScript types and interfaces used across both frontend and backend.
