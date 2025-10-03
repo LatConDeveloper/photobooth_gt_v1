@@ -192,8 +192,8 @@ photo-booth-app/shared/dist/
 tmp/
 temp/
 
-# Lock files
-package-lock.json
+# Lock files (comment out package-lock.json if you want to include it)
+# package-lock.json
 yarn.lock
 pnpm-lock.yaml
 
