@@ -49,6 +49,11 @@ jspm_packages/
 .env.production
 .env.development
 
+# Keep template and example files but ignore actual .env files
+!.env.example
+!.env.template
+!.env.sample
+
 # parcel-bundler cache (https://parceljs.org/)
 .cache
 .parcel-cache
